@@ -1,4 +1,4 @@
-const listPekerjaan = [
+export const listPekerjaan = [
   "guru",
   "dokter",
   "hakim",
@@ -11,6 +11,6 @@ const listPekerjaan = [
   "Software Developer"
 ];
 
-for (let i = 0; i < listPekerjaan.length; i++) {
-  console.log("Nama Pekerjaan:", listPekerjaan[i])
-}
+// for (let i = 0; i < listPekerjaan.length; i++) {
+//   console.log("Nama Pekerjaan:", listPekerjaan[i])
+// }
