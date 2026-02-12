@@ -1,13 +1,16 @@
-
 const listPekerjaan = [
-  { nama: "guru" },
-  { nama: "dokter" },
-  { nama: "hakim" },
-  { nama: "musisi" },
-  { nama: "pilot" },
-  { nama: "sopir" },
-  { nama: "masinis" },
-  { nama: "petani" },
-  { nama: "nelayan" },
-  { nama: "Software Developer" }
+  "guru",
+  "dokter",
+  "hakim",
+  "musisi",
+  "pilot",
+  "sopir",
+  "masinis",
+  "petani",
+  "nelayan",
+  "Software Developer"
 ];
+
+for (let i = 0; i < listPekerjaan.length; i++) {
+  console.log("Nama Pekerjaan:", listPekerjaan[i])
+}
